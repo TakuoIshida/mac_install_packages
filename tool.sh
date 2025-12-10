@@ -15,3 +15,6 @@ bun --version
 
 # gemini mcp
 npx https://github.com/google-gemini/gemini-cli
+
+# orbstack
+brew install --cask orbstack
