@@ -1,6 +1,6 @@
 #!bin/bash
-curl https://get.volta.sh | bash
-volta -v
+curl -fsSL https://bun.sh/install | bash
+bun --version
 
 # node
 volta install node
