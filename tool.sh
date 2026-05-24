@@ -18,3 +18,7 @@ npx https://github.com/google-gemini/gemini-cli
 
 # orbstack
 brew install --cask orbstack
+
+# rtk token 節約
+brew install rtk
+rtk init -g
