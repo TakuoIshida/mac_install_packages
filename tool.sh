@@ -22,3 +22,6 @@ brew install --cask orbstack
 # rtk token 節約
 brew install rtk
 rtk init -g
+
+# cursor trail（マウスカーソルの軌跡）
+brew install --cask mdrzn/tap/cursortrail
